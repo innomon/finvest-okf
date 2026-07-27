@@ -49,5 +49,8 @@ usage_window: { from: 2026-01-01, to: 2026-06-30 }
 3. **Tool Scripts (`references/tools/qlib/`)**:
    * Custom runner scripts and config YAML files sit under `references/tools/qlib/` as executable reference assets.
 
+4. **Open-Source Alternatives**:
+   * For comparative evaluation against vectorbt, LEAN, FinRL, FinGPT, and Backtrader, see [Open-Source Alternatives to Qlib](/references/tools/alt-qlib.md).
+
 [^microsoft-qlib-github]: Microsoft Qlib GitHub Repository
 [^qlib-docs]: Microsoft Qlib Documentation & Tutorials

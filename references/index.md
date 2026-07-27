@@ -14,3 +14,5 @@ Directory containing operational attester scripts, skill specifications, and ref
 * [Markdown to PDF Skill](/references/skills/md-to-pdf/SKILL.md) - Document generation tool converting OKF briefs to styled PDF format.
 * [Markdown to EPUB Skill](/references/skills/md-to-epub/SKILL.md) - E-book compilation tool converting OKF collections into EPUB e-books.
 * [Microsoft Qlib Platform](/references/tools/qlib.md) - AI-oriented quantitative investment platform for factor engineering, model training, and backtesting.
+* [Alternatives to Qlib](/references/tools/alt-qlib.md) - Comparative analysis of open-source quantitative finance and algorithmic trading frameworks.
+

@@ -17,3 +17,5 @@
 * **Creation**: Documented key financial metrics and ratios (Sharpe Ratio, CAGR, ROIC, Free Cash Flow, P/E Ratio, Dividend Yield).
 * **Creation**: Introduced investment playbooks (Value Investing Framework, Portfolio Rebalancing, Risk Management).
 * **Creation**: Created Attested Computations for CAGR, WACC, Sharpe Ratio, and DCF Valuation models with Python attesters.
+* **Creation**: Added OKF-compliant reference document for [Alternatives to Qlib](/references/tools/alt-qlib.md) covering FinRL, FinGPT, vectorbt, LEAN, Backtrader, Zipline Reloaded, and vn.py.
+
