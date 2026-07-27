@@ -13,3 +13,4 @@ Directory containing operational attester scripts, skill specifications, and ref
 * [Financial PDF Processor Skill](/references/skills/pdf-processor/SKILL.md) - Extraction of text, financial tables, and charts from PDF prospectuses and reports.
 * [Markdown to PDF Skill](/references/skills/md-to-pdf/SKILL.md) - Document generation tool converting OKF briefs to styled PDF format.
 * [Markdown to EPUB Skill](/references/skills/md-to-epub/SKILL.md) - E-book compilation tool converting OKF collections into EPUB e-books.
+* [Microsoft Qlib Platform](/references/tools/qlib.md) - AI-oriented quantitative investment platform for factor engineering, model training, and backtesting.
