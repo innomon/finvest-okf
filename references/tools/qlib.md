@@ -52,5 +52,8 @@ usage_window: { from: 2026-01-01, to: 2026-06-30 }
 4. **Open-Source Alternatives**:
    * For comparative evaluation against vectorbt, LEAN, FinRL, FinGPT, and Backtrader, see [Open-Source Alternatives to Qlib](/references/tools/alt-qlib.md).
 
+5. **Automated R&D and Factor Mining**:
+   * For autonomous factor mining and joint factor-model co-optimization powered by LLMs, see [Microsoft RD-Agent Framework](/references/tools/rd-agent.md).
+
 [^microsoft-qlib-github]: Microsoft Qlib GitHub Repository
 [^qlib-docs]: Microsoft Qlib Documentation & Tutorials

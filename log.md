@@ -18,4 +18,8 @@
 * **Creation**: Introduced investment playbooks (Value Investing Framework, Portfolio Rebalancing, Risk Management).
 * **Creation**: Created Attested Computations for CAGR, WACC, Sharpe Ratio, and DCF Valuation models with Python attesters.
 * **Creation**: Added OKF-compliant reference document for [Alternatives to Qlib](/references/tools/alt-qlib.md) covering FinRL, FinGPT, vectorbt, LEAN, Backtrader, Zipline Reloaded, and vn.py.
+* **Creation**: Added technical report document for [Microsoft RD-Agent Framework](/references/tools/rd-agent.md) covering arXiv:2505.14738, dual-agent architecture, multi-trace evolution, and R&D-Agent(Q) factor-model co-optimization.
+* **Creation**: Published reference concept document for [GBDT vs Neural Networks](/references/models/gbdt-vs-neural-nets.md) detailing gradient boosted trees vs. deep learning for factor modeling and model co-optimization.
+
+
 

@@ -15,4 +15,8 @@ Directory containing operational attester scripts, skill specifications, and ref
 * [Markdown to EPUB Skill](/references/skills/md-to-epub/SKILL.md) - E-book compilation tool converting OKF collections into EPUB e-books.
 * [Microsoft Qlib Platform](/references/tools/qlib.md) - AI-oriented quantitative investment platform for factor engineering, model training, and backtesting.
 * [Alternatives to Qlib](/references/tools/alt-qlib.md) - Comparative analysis of open-source quantitative finance and algorithmic trading frameworks.
+* [Microsoft RD-Agent Framework](/references/tools/rd-agent.md) - LLM-powered dual-agent system for automated AI R&D, factor mining, and model co-optimization (arXiv:2505.14738).
+* [GBDT vs Neural Networks](/references/models/gbdt-vs-neural-nets.md) - Comparative breakdown of Gradient Boosted Decision Trees vs. Neural Networks for quantitative alpha discovery.
+
+
 
