@@ -1,0 +1,56 @@
+---
+okf_version: "0.2"
+---
+
+# Financial Investment Knowledgebase (OKF)
+
+Welcome to the **Public Financial Investment Knowledgebase**, built using the [Open Knowledge Format (OKF) v0.2 specification](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md).
+
+This bundle contains curated, human-readable, and machine-verifiable knowledge covering asset classes, financial metrics, valuation methodologies, investment playbooks, attested financial computations, and operational agent skills.
+
+## Knowledge Catalog
+
+### Asset Classes
+* [Equities](/asset-classes/equities.md) - Overview of common and preferred equity instruments, ownership rights, and valuation dynamics.
+* [Fixed Income](/asset-classes/fixed-income.md) - Debt securities including government, corporate bonds, yield curves, and interest rate sensitivity.
+* [Real Estate](/asset-classes/real-estate.md) - Commercial and residential real estate, REITs, and physical property investment metrics.
+* [Commodities](/asset-classes/commodities.md) - Hard and soft commodities, futures contracts, hedging, and macro supply/demand drivers.
+* [Crypto Assets](/asset-classes/crypto-assets.md) - Digital assets, blockchain tokens, decentralized finance (DeFi), and crypto valuation frameworks.
+
+### Valuation Methodologies
+* [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md) - Intrinsic valuation based on projected future free cash flows discounted at WACC.
+* [Comparable Company Analysis](/valuations/comparable-company-analysis.md) - Relative valuation using market multiples (P/E, EV/EBITDA, EV/Sales).
+* [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md) - Calculation of a firm's cost of capital weighting debt and equity costs.
+
+### Financial Metrics & Ratios
+* [Sharpe Ratio](/metrics/sharpe-ratio.md) - Risk-adjusted return measure comparing excess return to standard deviation.
+* [Compound Annual Growth Rate (CAGR)](/metrics/cagr.md) - Geometric progression ratio providing constant rate of return over a time period.
+* [Return on Invested Capital (ROIC)](/metrics/roic.md) - Profitability metric measuring return generated on total capital invested.
+* [Free Cash Flow (FCF)](/metrics/free-cash-flow.md) - Operating cash flow minus capital expenditures available to security holders.
+* [Price-to-Earnings Ratio (P/E)](/metrics/pe-ratio.md) - Valuation ratio comparing share price to earnings per share.
+* [Dividend Yield](/metrics/dividend-yield.md) - Annual dividend payouts relative to market share price.
+
+### Investment Playbooks & Strategies
+* [Value Investing Framework](/playbooks/value-investing-framework.md) - Fundamental analysis strategy focusing on intrinsic value margin of safety.
+* [Portfolio Rebalancing](/playbooks/portfolio-rebalancing.md) - Systematic strategy for resetting target asset allocation weights to control risk.
+* [Risk Management & Position Sizing](/playbooks/risk-management.md) - Stop loss strategies, Value at Risk (VaR), and capital allocation principles.
+
+### Markets & Exchanges
+* [Equity Markets](/markets/equity-markets.md) - Public stock exchanges, liquidity tiers, primary/secondary offerings, and market structure.
+* [Bond Markets](/markets/bond-markets.md) - Over-the-counter debt markets, sovereign debt auctions, credit ratings, and yield spreads.
+
+### Attested Computations
+* [CAGR Computation](/computations/cagr-calc.md) - Sanctioned computation to calculate Compound Annual Growth Rate.
+* [WACC Computation](/computations/wacc-calc.md) - Attested computation for Weighted Average Cost of Capital.
+* [Sharpe Ratio Computation](/computations/sharpe-ratio-calc.md) - Sanctioned formula execution for risk-adjusted Sharpe Ratio.
+* [DCF Valuation Model](/computations/dcf-calc.md) - Attested multi-stage Discounted Cash Flow calculation model.
+
+### Agent Skills & References
+* [References Directory](/references/index.md) - Operational attesters, skill specifications, and schemas.
+* [Beancount Accounting Skill](/references/skills/beancount-accounting/SKILL.md) - Financial double-entry ledger management and reporting workflows.
+* [Financial PDF Processor Skill](/references/skills/pdf-processor/SKILL.md) - PDF extraction of financial reports, prospectuses, and statement tables.
+* [OKF Ingest Skill](/references/skills/ingest/SKILL.md) - Automatic scratch folder ingestion and taxonomy formatting (`/ingest`).
+* [OKF Visualize Skill](/references/skills/visualize/SKILL.md) - Graph compilation of knowledgebase topology (`/visualize`).
+* [OKF Validate Skill](/references/skills/validate/SKILL.md) - OKF v0.2 spec auditor and link integrity validator (`/validate`).
+* [Markdown to PDF Skill](/references/skills/md-to-pdf/SKILL.md) - Report compilation converting Markdown briefs to PDF format.
+* [Markdown to EPUB Skill](/references/skills/md-to-epub/SKILL.md) - E-book compilation converting Markdown guides to EPUB.

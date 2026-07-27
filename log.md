@@ -1,0 +1,19 @@
+# Knowledgebase Update Log
+
+## 2026-07-27
+* **Import**: Imported agent skills from `ab-okf` into `finvest-okf` (`.agents/skills/` and `references/skills/`), adapting them for financial knowledge domain:
+  * **Beancount Accounting**: Plain-text accounting, ledger reconciliation, financial reporting (P&L, Balance Sheet), and export to Tally/Zoho/Frappe.
+  * **Financial PDF Processor**: Extraction of text, financial tables, and charts from PDF prospectuses and annual 10-K filings.
+  * **OKF Ingestion (`/ingest`)**: Automatic classification and promotion of raw notes from `scratch/` into financial taxonomy.
+  * **OKF Graph Visualization (`/visualize`)**: Interactive D3 graph compilation tool (`graph.html`).
+  * **OKF Spec Validation (`/validate`)**: OKF v0.2 specification and link integrity auditor.
+  * **Markdown to PDF (`/md-to-pdf`)**: PDF report generator for investment playbooks and briefs.
+  * **Markdown to EPUB (`/md-to-epub`)**: E-book compiler for financial knowledge guides.
+  * **Google Cloud Deploy (`/gcloud-deploy`)**: Go CLI deployment tool for Cloud Run (handcrafted without Cobra/pflag).
+  * **Frappe Expert**: ERPNext financial app integration and DocType development.
+* **Initialization**: Established Open Knowledge Format (OKF v0.2) directory hierarchy and repository structure.
+* **Creation**: Added foundational concept documents for core asset classes (Equities, Fixed Income, Real Estate, Commodities, Crypto Assets).
+* **Creation**: Published core valuation methodology concepts (DCF Valuation, Comparable Company Analysis, WACC).
+* **Creation**: Documented key financial metrics and ratios (Sharpe Ratio, CAGR, ROIC, Free Cash Flow, P/E Ratio, Dividend Yield).
+* **Creation**: Introduced investment playbooks (Value Investing Framework, Portfolio Rebalancing, Risk Management).
+* **Creation**: Created Attested Computations for CAGR, WACC, Sharpe Ratio, and DCF Valuation models with Python attesters.
