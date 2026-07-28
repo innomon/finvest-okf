@@ -1,6 +1,10 @@
 # Knowledgebase Update Log
 
+## 2026-07-28
+* **Creation**: Formatted [Stock Markets FAQ](/markets/stock-markets-faq.md) to OKF v0.2 specification, including YAML frontmatter, taxonomy taxonomy tags, clean Q&A markdown formatting, and index linkage.
+
 ## 2026-07-27
+
 * **Import**: Imported agent skills from `ab-okf` into `finvest-okf` (`.agents/skills/` and `references/skills/`), adapting them for financial knowledge domain:
   * **Beancount Accounting**: Plain-text accounting, ledger reconciliation, financial reporting (P&L, Balance Sheet), and export to Tally/Zoho/Frappe.
   * **Financial PDF Processor**: Extraction of text, financial tables, and charts from PDF prospectuses and annual 10-K filings.
