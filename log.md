@@ -1,6 +1,8 @@
 # Knowledgebase Update Log
 
 ## 2026-07-28
+* **Creation**: Ingested [NSE Broker & Market Data APIs](/markets/broking-api.md) into knowledgebase.
+
 * **Creation**: Formatted [Stock Markets FAQ](/markets/stock-markets-faq.md) to OKF v0.2 specification, including YAML frontmatter, taxonomy taxonomy tags, clean Q&A markdown formatting, and index linkage.
 
 ## 2026-07-27
