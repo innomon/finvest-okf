@@ -372,6 +372,22 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/metrics/dividend-yield.md"
   },
   {
+    "id": "/metrics/reinvestment-rate.md",
+    "label": "Aswath Damodaran Estimation of Growth Rates",
+    "type": "Metric",
+    "description": "Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.",
+    "tags": [
+      "metric",
+      "reinvestment-rate",
+      "growth",
+      "roic",
+      "fcf",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/metrics/reinvestment-rate.md"
+  },
+  {
     "id": "/metrics/pe-ratio.md",
     "label": "US SEC Guide to Price-to-Earnings Ratio",
     "type": "Metric",
@@ -444,6 +460,22 @@
     ],
     "timestamp": "",
     "absolute_path": "/home/innomon/Documents/finvest-okf/metrics/roic.md"
+  },
+  {
+    "id": "/metrics/equity-risk-premium.md",
+    "label": "Aswath Damodaran Implied Equity Risk Premium Paper",
+    "type": "Metric",
+    "description": "Measure of excess return required over risk-free rate, introducing Damodaran implied ERP and Country Risk Premium (CRP).",
+    "tags": [
+      "metric",
+      "erp",
+      "crp",
+      "cost-of-capital",
+      "wacc",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/metrics/equity-risk-premium.md"
   },
   {
     "id": "/metrics/index.md",
@@ -524,6 +556,22 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/markets/stock-markets-faq.md"
   },
   {
+    "id": "/valuations/real-options-valuation.md",
+    "label": "Aswath Damodaran Real Options Valuation",
+    "type": "Valuation Framework",
+    "description": "Valuation framework applying Black-Scholes option pricing to corporate real options, patents, undeveloped reserves, and distressed equity.",
+    "tags": [
+      "valuation",
+      "real-options",
+      "black-scholes",
+      "patents",
+      "distressed-equity",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/valuations/real-options-valuation.md"
+  },
+  {
     "id": "/valuations/dcf-valuation.md",
     "label": "Aswath Damodaran Discounted Cash Flow Valuation Guide",
     "type": "Valuation Framework",
@@ -537,6 +585,21 @@
     ],
     "timestamp": "",
     "absolute_path": "/home/innomon/Documents/finvest-okf/valuations/dcf-valuation.md"
+  },
+  {
+    "id": "/valuations/relative-valuation.md",
+    "label": "Aswath Damodaran Relative Valuation Framework",
+    "type": "Valuation Framework",
+    "description": "Valuation methodology comparing asset pricing using market multiples (P/E, EV/EBITDA, EV/Sales) adjusted for growth and risk.",
+    "tags": [
+      "valuation",
+      "relative-valuation",
+      "pe-ratio",
+      "ev-ebitda",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/valuations/relative-valuation.md"
   },
   {
     "id": "/valuations/index.md",
@@ -798,6 +861,21 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/computations/dcf-calc.md"
   },
   {
+    "id": "/computations/synthetic-rating-calc.md",
+    "label": "Damodaran Ratings and Default Spreads Data",
+    "type": "Attested Computation",
+    "description": "Attested calculation mapping firm interest coverage ratios to Damodaran synthetic credit ratings and default spreads.",
+    "tags": [
+      "computation",
+      "synthetic-rating",
+      "cost-of-debt",
+      "interest-coverage",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/computations/synthetic-rating-calc.md"
+  },
+  {
     "id": "/computations/index.md",
     "label": "Index",
     "type": "Reference",
@@ -931,6 +1009,21 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/risk-management.md"
   },
   {
+    "id": "/playbooks/narrative-and-numbers.md",
+    "label": "Narrative and Numbers: The Value of Stories in Business",
+    "type": "Playbook",
+    "description": "Playbook connecting qualitative business strategy stories with quantitative DCF valuation inputs.",
+    "tags": [
+      "playbook",
+      "narrative-and-numbers",
+      "dcf",
+      "valuation-strategy",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/narrative-and-numbers.md"
+  },
+  {
     "id": "/playbooks/value-investing-framework.md",
     "label": "Benjamin Graham - The Intelligent Investor & Security Analysis",
     "type": "Playbook",
@@ -952,9 +1045,53 @@
     "tags": [],
     "timestamp": "",
     "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/index.md"
+  },
+  {
+    "id": "/playbooks/young-growth-valuation.md",
+    "label": "Aswath Damodaran Valuing Young, Start-up or Growth Companies",
+    "type": "Playbook",
+    "description": "Valuation playbook for early-stage and high-growth companies with operating losses and survival risk.",
+    "tags": [
+      "playbook",
+      "young-growth",
+      "tech-valuation",
+      "tam",
+      "survival-probability",
+      "damodaran"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/young-growth-valuation.md"
   }
 ];
         const edgesData = [
+  {
+    "from": "/log.md",
+    "to": "/valuations/relative-valuation.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/valuations/real-options-valuation.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/metrics/equity-risk-premium.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/metrics/reinvestment-rate.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/playbooks/young-growth-valuation.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/computations/synthetic-rating-calc.md"
+  },
   {
     "from": "/log.md",
     "to": "/markets/broking-api.md"
@@ -1009,6 +1146,14 @@
   },
   {
     "from": "/index.md",
+    "to": "/valuations/relative-valuation.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/valuations/real-options-valuation.md"
+  },
+  {
+    "from": "/index.md",
     "to": "/metrics/sharpe-ratio.md"
   },
   {
@@ -1033,6 +1178,14 @@
   },
   {
     "from": "/index.md",
+    "to": "/metrics/equity-risk-premium.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/metrics/reinvestment-rate.md"
+  },
+  {
+    "from": "/index.md",
     "to": "/playbooks/value-investing-framework.md"
   },
   {
@@ -1042,6 +1195,14 @@
   {
     "from": "/index.md",
     "to": "/playbooks/risk-management.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/playbooks/young-growth-valuation.md"
   },
   {
     "from": "/index.md",
@@ -1066,6 +1227,10 @@
   {
     "from": "/index.md",
     "to": "/computations/dcf-calc.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/computations/synthetic-rating-calc.md"
   },
   {
     "from": "/index.md",
@@ -1100,6 +1265,18 @@
     "to": "/references/skills/md-to-epub/SKILL.md"
   },
   {
+    "from": "/metrics/reinvestment-rate.md",
+    "to": "/metrics/free-cash-flow.md"
+  },
+  {
+    "from": "/metrics/reinvestment-rate.md",
+    "to": "/metrics/roic.md"
+  },
+  {
+    "from": "/metrics/reinvestment-rate.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
     "from": "/metrics/free-cash-flow.md",
     "to": "/valuations/dcf-valuation.md"
   },
@@ -1114,6 +1291,18 @@
   {
     "from": "/metrics/roic.md",
     "to": "/valuations/wacc.md"
+  },
+  {
+    "from": "/metrics/equity-risk-premium.md",
+    "to": "/valuations/wacc.md"
+  },
+  {
+    "from": "/metrics/equity-risk-premium.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/metrics/equity-risk-premium.md",
+    "to": "/markets/bond-markets.md"
   },
   {
     "from": "/metrics/index.md",
@@ -1138,6 +1327,14 @@
   {
     "from": "/metrics/index.md",
     "to": "/metrics/dividend-yield.md"
+  },
+  {
+    "from": "/metrics/index.md",
+    "to": "/metrics/equity-risk-premium.md"
+  },
+  {
+    "from": "/metrics/index.md",
+    "to": "/metrics/reinvestment-rate.md"
   },
   {
     "from": "/markets/index.md",
@@ -1168,12 +1365,36 @@
     "to": "/markets/bond-markets.md"
   },
   {
+    "from": "/valuations/real-options-valuation.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/valuations/real-options-valuation.md",
+    "to": "/valuations/wacc.md"
+  },
+  {
+    "from": "/valuations/real-options-valuation.md",
+    "to": "/playbooks/risk-management.md"
+  },
+  {
     "from": "/valuations/dcf-valuation.md",
     "to": "/valuations/wacc.md"
   },
   {
     "from": "/valuations/dcf-valuation.md",
     "to": "/computations/dcf-calc.md"
+  },
+  {
+    "from": "/valuations/relative-valuation.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/valuations/relative-valuation.md",
+    "to": "/metrics/pe-ratio.md"
+  },
+  {
+    "from": "/valuations/relative-valuation.md",
+    "to": "/valuations/comparable-company-analysis.md"
   },
   {
     "from": "/valuations/index.md",
@@ -1186,6 +1407,14 @@
   {
     "from": "/valuations/index.md",
     "to": "/valuations/wacc.md"
+  },
+  {
+    "from": "/valuations/index.md",
+    "to": "/valuations/relative-valuation.md"
+  },
+  {
+    "from": "/valuations/index.md",
+    "to": "/valuations/real-options-valuation.md"
   },
   {
     "from": "/valuations/wacc.md",
@@ -1384,6 +1613,10 @@
     "to": "/computations/dcf-calc.md"
   },
   {
+    "from": "/computations/index.md",
+    "to": "/computations/synthetic-rating-calc.md"
+  },
+  {
     "from": "/asset-classes/fixed-income.md",
     "to": "/valuations/wacc.md"
   },
@@ -1444,6 +1677,18 @@
     "to": "/metrics/sharpe-ratio.md"
   },
   {
+    "from": "/playbooks/narrative-and-numbers.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/playbooks/narrative-and-numbers.md",
+    "to": "/playbooks/value-investing-framework.md"
+  },
+  {
+    "from": "/playbooks/narrative-and-numbers.md",
+    "to": "/playbooks/risk-management.md"
+  },
+  {
     "from": "/playbooks/value-investing-framework.md",
     "to": "/metrics/roic.md"
   },
@@ -1466,6 +1711,26 @@
   {
     "from": "/playbooks/index.md",
     "to": "/playbooks/risk-management.md"
+  },
+  {
+    "from": "/playbooks/index.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/playbooks/index.md",
+    "to": "/playbooks/young-growth-valuation.md"
+  },
+  {
+    "from": "/playbooks/young-growth-valuation.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/playbooks/young-growth-valuation.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/playbooks/young-growth-valuation.md",
+    "to": "/valuations/wacc.md"
   }
 ];
 

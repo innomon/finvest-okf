@@ -21,6 +21,8 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md) - Intrinsic valuation based on projected future free cash flows discounted at WACC.
 * [Comparable Company Analysis](/valuations/comparable-company-analysis.md) - Relative valuation using market multiples (P/E, EV/EBITDA, EV/Sales).
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md) - Calculation of a firm's cost of capital weighting debt and equity costs.
+* [Relative Valuation Framework](/valuations/relative-valuation.md) - Valuation methodology comparing asset pricing using market multiples (P/E, EV/EBITDA, EV/Sales) adjusted for growth and risk.
+* [Real Options Valuation Framework](/valuations/real-options-valuation.md) - Valuation framework applying Black-Scholes option pricing to corporate real options, patents, undeveloped reserves, and distressed equity.
 
 ### Financial Metrics & Ratios
 * [Sharpe Ratio](/metrics/sharpe-ratio.md) - Risk-adjusted return measure comparing excess return to standard deviation.
@@ -29,11 +31,15 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Free Cash Flow (FCF)](/metrics/free-cash-flow.md) - Operating cash flow minus capital expenditures available to security holders.
 * [Price-to-Earnings Ratio (P/E)](/metrics/pe-ratio.md) - Valuation ratio comparing share price to earnings per share.
 * [Dividend Yield](/metrics/dividend-yield.md) - Annual dividend payouts relative to market share price.
+* [Equity Risk Premium (ERP)](/metrics/equity-risk-premium.md) - Measure of excess return required over risk-free rate, introducing Damodaran implied ERP and Country Risk Premium (CRP).
+* [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) - Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.
 
 ### Investment Playbooks & Strategies
 * [Value Investing Framework](/playbooks/value-investing-framework.md) - Fundamental analysis strategy focusing on intrinsic value margin of safety.
 * [Portfolio Rebalancing](/playbooks/portfolio-rebalancing.md) - Systematic strategy for resetting target asset allocation weights to control risk.
 * [Risk Management & Position Sizing](/playbooks/risk-management.md) - Stop loss strategies, Value at Risk (VaR), and capital allocation principles.
+* [Narrative and Numbers Framework](/playbooks/narrative-and-numbers.md) - Playbook connecting qualitative business strategy stories with quantitative DCF valuation inputs.
+* [Young Growth & Tech Company Valuation](/playbooks/young-growth-valuation.md) - Valuation playbook for early-stage and high-growth companies with operating losses and survival risk.
 
 ### Markets & Exchanges
 * [Equity Markets](/markets/equity-markets.md) - Public stock exchanges, liquidity tiers, primary/secondary offerings, and market structure.
@@ -44,6 +50,7 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [WACC Computation](/computations/wacc-calc.md) - Attested computation for Weighted Average Cost of Capital.
 * [Sharpe Ratio Computation](/computations/sharpe-ratio-calc.md) - Sanctioned formula execution for risk-adjusted Sharpe Ratio.
 * [DCF Valuation Model](/computations/dcf-calc.md) - Attested multi-stage Discounted Cash Flow calculation model.
+* [Synthetic Credit Rating Computation](/computations/synthetic-rating-calc.md) - Attested calculation mapping firm interest coverage ratios to Damodaran synthetic credit ratings and default spreads.
 
 ### Agent Skills & References
 * [References Directory](/references/index.md) - Operational attesters, skill specifications, and schemas.

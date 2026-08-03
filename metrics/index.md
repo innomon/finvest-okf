@@ -10,3 +10,5 @@ Directory of essential financial metrics, ratios, and performance measures used 
 * [Free Cash Flow (FCF)](/metrics/free-cash-flow.md) - Cash available after capital expenditures for debt service and shareholder returns.
 * [Price-to-Earnings Ratio (P/E)](/metrics/pe-ratio.md) - Relative equity valuation metric comparing stock price to per-share earnings.
 * [Dividend Yield](/metrics/dividend-yield.md) - Ratio of annual dividend payments relative to stock price.
+* [Equity Risk Premium (ERP)](/metrics/equity-risk-premium.md) - Measure of excess return required over risk-free rate, introducing Damodaran implied ERP and Country Risk Premium (CRP).
+* [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) - Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.

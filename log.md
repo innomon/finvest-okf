@@ -1,5 +1,15 @@
 # Knowledgebase Update Log
 
+## 2026-08-03
+* **Creation**: Ingested [Relative Valuation Framework](/valuations/relative-valuation.md) into knowledgebase.
+* **Creation**: Ingested [Real Options Valuation Framework](/valuations/real-options-valuation.md) into knowledgebase.
+* **Creation**: Ingested [Equity Risk Premium (ERP)](/metrics/equity-risk-premium.md) into knowledgebase.
+* **Creation**: Ingested [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) into knowledgebase.
+* **Creation**: Ingested [Narrative and Numbers Framework](/playbooks/narrative-and-numbers.md) into knowledgebase.
+* **Creation**: Ingested [Young Growth & Tech Company Valuation](/playbooks/young-growth-valuation.md) into knowledgebase.
+* **Creation**: Ingested [Synthetic Credit Rating & Default Spread Computation](/computations/synthetic-rating-calc.md) into knowledgebase.
+
+
 ## 2026-07-28
 * **Creation**: Ingested [NSE Broker & Market Data APIs](/markets/broking-api.md) into knowledgebase.
 

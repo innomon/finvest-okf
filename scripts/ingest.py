@@ -202,7 +202,18 @@ def main():
         fm_lines = ["---"]
         for k, v in merged_fm.items():
             if isinstance(v, list):
-                fm_lines.append(f"{k}: [{', '.join(v)}]")
+                if v and isinstance(v[0], dict):
+                    fm_lines.append(f"{k}:")
+                    for subitem in v:
+                        first_key = True
+                        for dk, dv in subitem.items():
+                            if first_key:
+                                fm_lines.append(f"  - {dk}: {dv}")
+                                first_key = False
+                            else:
+                                fm_lines.append(f"    {dk}: {dv}")
+                else:
+                    fm_lines.append(f"{k}: [{', '.join(str(x) for x in v)}]")
             elif isinstance(v, dict):
                 dict_str = ", ".join([f"{dk}: {dv}" for dk, dv in v.items()])
                 fm_lines.append(f"{k}: {{ {dict_str} }}")
