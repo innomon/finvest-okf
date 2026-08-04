@@ -36,3 +36,7 @@ Where:
 Execute exact multi-period DCF valuations using the [DCF Attested Computation](/computations/dcf-calc.md).
 
 [^damodaran-dcf]: Aswath Damodaran Discounted Cash Flow Valuation Guide
+
+# Related Concepts
+
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.

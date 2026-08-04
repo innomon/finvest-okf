@@ -36,6 +36,8 @@ $$\text{CRP} = \text{Sovereign Default Spread} \times \left( \frac{\sigma_{\text
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md)
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Bond Markets](/markets/bond-markets.md)

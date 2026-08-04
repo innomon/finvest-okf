@@ -40,6 +40,8 @@ $$\text{Fundamental Net Income Growth } (g_{\text{net}}) = \text{Return on Equit
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
 * [Free Cash Flow (FCF)](/metrics/free-cash-flow.md)
 * [Return on Invested Capital (ROIC)](/metrics/roic.md)
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)

@@ -650,6 +650,21 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/references/index.md"
   },
   {
+    "id": "/references/taxonomy.md",
+    "label": "OKF v0.2 Financial Knowledge Taxonomy Specification",
+    "type": "Reference",
+    "description": "Canonical taxonomy specification defining concept types, directory structures, YAML frontmatter schemas, link conventions, and ingestion rules.",
+    "tags": [
+      "taxonomy",
+      "okf",
+      "specification",
+      "reference",
+      "standards"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/references/taxonomy.md"
+  },
+  {
     "id": "/references/tools/rd-agent.md",
     "label": "R&D-Agent: Automating Data-Driven AI Solution Building Through LLM-Powered Automated Research, Development, and Evolution",
     "type": "Reference",
@@ -741,7 +756,7 @@
     "id": "/references/skills/ingest/SKILL.md",
     "label": "OKF Ingest Skill",
     "type": "Skill",
-    "description": "Skill specification for ingesting unformatted markdown notes and assets into the Financial OKF knowledgebase.",
+    "description": "Skill specification for ingesting unformatted markdown notes, research briefs, and assets into the Financial OKF knowledgebase with bidirectional linking (to/fro), taxonomy updates, and graph visualization.",
     "tags": [],
     "timestamp": "",
     "absolute_path": "/home/innomon/Documents/finvest-okf/references/skills/ingest/SKILL.md"
@@ -994,6 +1009,24 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/portfolio-rebalancing.md"
   },
   {
+    "id": "/playbooks/math2money.md",
+    "label": "James H. Simons: Quantitative Investment & Model Infrastructure",
+    "type": "Playbook",
+    "description": "Master transcript, executive summary, and key takeaways from James Simons on quantitative model building, talent acquisition, culture, and research philanthropy.",
+    "tags": [
+      "playbook",
+      "quantitative-investing",
+      "medallion-fund",
+      "renaissance-technologies",
+      "mathematics",
+      "model-building",
+      "algorithmic-trading",
+      "philanthropy"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/math2money.md"
+  },
+  {
     "id": "/playbooks/risk-management.md",
     "label": "GARP Financial Risk Manager (FRM) Handbook",
     "type": "Playbook",
@@ -1038,6 +1071,24 @@
     "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/value-investing-framework.md"
   },
   {
+    "id": "/playbooks/damodaran-valuation-playbook.md",
+    "label": "Narrative and Numbers: The Value of Stories in Business",
+    "type": "Playbook",
+    "description": "Comprehensive valuation playbook unifying Damodaran's DCF methodology, narrative-to-numbers workflow, young growth valuation, relative valuation multiples, implied ERP, and real options.",
+    "tags": [
+      "playbook",
+      "damodaran",
+      "dcf",
+      "valuation-strategy",
+      "narrative-and-numbers",
+      "young-growth",
+      "erp",
+      "relative-valuation"
+    ],
+    "timestamp": "",
+    "absolute_path": "/home/innomon/Documents/finvest-okf/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
     "id": "/playbooks/index.md",
     "label": "Index",
     "type": "Reference",
@@ -1064,6 +1115,26 @@
   }
 ];
         const edgesData = [
+  {
+    "from": "/AGENTS.md",
+    "to": "/references/taxonomy.md"
+  },
+  {
+    "from": "/AGENTS.md",
+    "to": "/references/taxonomy.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/references/taxonomy.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/log.md",
+    "to": "/playbooks/math2money.md"
+  },
   {
     "from": "/log.md",
     "to": "/valuations/relative-valuation.md"
@@ -1186,6 +1257,14 @@
   },
   {
     "from": "/index.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/index.md",
+    "to": "/playbooks/math2money.md"
+  },
+  {
+    "from": "/index.md",
     "to": "/playbooks/value-investing-framework.md"
   },
   {
@@ -1234,6 +1313,10 @@
   },
   {
     "from": "/index.md",
+    "to": "/references/taxonomy.md"
+  },
+  {
+    "from": "/index.md",
     "to": "/references/index.md"
   },
   {
@@ -1266,6 +1349,10 @@
   },
   {
     "from": "/metrics/reinvestment-rate.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/metrics/reinvestment-rate.md",
     "to": "/metrics/free-cash-flow.md"
   },
   {
@@ -1291,6 +1378,10 @@
   {
     "from": "/metrics/roic.md",
     "to": "/valuations/wacc.md"
+  },
+  {
+    "from": "/metrics/equity-risk-premium.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
   },
   {
     "from": "/metrics/equity-risk-premium.md",
@@ -1366,6 +1457,10 @@
   },
   {
     "from": "/valuations/real-options-valuation.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/valuations/real-options-valuation.md",
     "to": "/valuations/dcf-valuation.md"
   },
   {
@@ -1383,6 +1478,14 @@
   {
     "from": "/valuations/dcf-valuation.md",
     "to": "/computations/dcf-calc.md"
+  },
+  {
+    "from": "/valuations/dcf-valuation.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/valuations/relative-valuation.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
   },
   {
     "from": "/valuations/relative-valuation.md",
@@ -1419,6 +1522,10 @@
   {
     "from": "/valuations/wacc.md",
     "to": "/computations/wacc-calc.md"
+  },
+  {
+    "from": "/references/index.md",
+    "to": "/references/taxonomy.md"
   },
   {
     "from": "/references/index.md",
@@ -1469,6 +1576,22 @@
     "to": "/references/models/gbdt-vs-neural-nets.md"
   },
   {
+    "from": "/references/taxonomy.md",
+    "to": "/references/skills/ingest/SKILL.md"
+  },
+  {
+    "from": "/references/taxonomy.md",
+    "to": "/references/skills/validate/SKILL.md"
+  },
+  {
+    "from": "/references/taxonomy.md",
+    "to": "/references/skills/visualize/SKILL.md"
+  },
+  {
+    "from": "/references/taxonomy.md",
+    "to": "/references/index.md"
+  },
+  {
     "from": "/references/tools/rd-agent.md",
     "to": "/references/tools/qlib.md"
   },
@@ -1549,6 +1672,10 @@
     "to": "/playbooks/risk-management.md"
   },
   {
+    "from": "/references/skills/ingest/SKILL.md",
+    "to": "/references/taxonomy.md"
+  },
+  {
     "from": "/references/skills/beancount-accounting/SKILL.md",
     "to": "/references/skills/beancount-accounting/references/beancount_syntax.md"
   },
@@ -1595,6 +1722,10 @@
   {
     "from": "/references/models/gbdt-vs-neural-nets.md",
     "to": "/playbooks/risk-management.md"
+  },
+  {
+    "from": "/computations/synthetic-rating-calc.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
   },
   {
     "from": "/computations/index.md",
@@ -1673,8 +1804,48 @@
     "to": "/asset-classes/real-estate.md"
   },
   {
+    "from": "/playbooks/math2money.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/playbooks/risk-management.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/playbooks/value-investing-framework.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/playbooks/young-growth-valuation.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/metrics/sharpe-ratio.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/playbooks/math2money.md",
+    "to": "/markets/equity-markets.md"
+  },
+  {
     "from": "/playbooks/risk-management.md",
     "to": "/metrics/sharpe-ratio.md"
+  },
+  {
+    "from": "/playbooks/risk-management.md",
+    "to": "/playbooks/math2money.md"
+  },
+  {
+    "from": "/playbooks/narrative-and-numbers.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/playbooks/narrative-and-numbers.md",
+    "to": "/playbooks/math2money.md"
   },
   {
     "from": "/playbooks/narrative-and-numbers.md",
@@ -1701,6 +1872,54 @@
     "to": "/valuations/dcf-valuation.md"
   },
   {
+    "from": "/playbooks/value-investing-framework.md",
+    "to": "/playbooks/math2money.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/valuations/dcf-valuation.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/playbooks/narrative-and-numbers.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/playbooks/young-growth-valuation.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/valuations/relative-valuation.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/valuations/real-options-valuation.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/metrics/equity-risk-premium.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/metrics/reinvestment-rate.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/metrics/free-cash-flow.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/computations/synthetic-rating-calc.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/computations/dcf-calc.md"
+  },
+  {
+    "from": "/playbooks/damodaran-valuation-playbook.md",
+    "to": "/playbooks/math2money.md"
+  },
+  {
     "from": "/playbooks/index.md",
     "to": "/playbooks/value-investing-framework.md"
   },
@@ -1719,6 +1938,18 @@
   {
     "from": "/playbooks/index.md",
     "to": "/playbooks/young-growth-valuation.md"
+  },
+  {
+    "from": "/playbooks/index.md",
+    "to": "/playbooks/math2money.md"
+  },
+  {
+    "from": "/playbooks/index.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
+  },
+  {
+    "from": "/playbooks/young-growth-valuation.md",
+    "to": "/playbooks/damodaran-valuation-playbook.md"
   },
   {
     "from": "/playbooks/young-growth-valuation.md",

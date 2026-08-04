@@ -4,6 +4,7 @@ Directory containing operational attester scripts, skill specifications, and ref
 
 ## Resources
 
+* [OKF Taxonomy Specification](/references/taxonomy.md) - Single canonical taxonomy specification defining concept types, directory structures, YAML frontmatter schemas, link conventions, and ingestion rules.
 * [Python Attesters Directory](/references/attesters/) - Deterministic Python scripts validating calculation receipts against sanctioned formulas.
 * [Python Calculator Skill](/references/skills/run-python-calc.md) - Execution specification for running financial calculations and emitting OKF receipts.
 * [OKF Ingestion Skill](/references/skills/ingest/SKILL.md) - Slash command `/ingest` specification for formatting and promoting scratch notes.

@@ -38,6 +38,8 @@ Relative valuation estimates the value of an asset by comparing it to the market
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Price-to-Earnings Ratio (P/E)](/metrics/pe-ratio.md)
 * [Comparable Company Analysis](/valuations/comparable-company-analysis.md)

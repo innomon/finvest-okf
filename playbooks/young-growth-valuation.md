@@ -29,6 +29,8 @@ Valuing young, high-growth, or early-stage technology companies presents unique 
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Narrative and Numbers Framework](/playbooks/narrative-and-numbers.md)
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md)

@@ -1,5 +1,10 @@
 # Knowledgebase Update Log
 
+## 2026-08-04
+* **Creation**: Established single canonical [OKF Taxonomy Specification](/references/taxonomy.md) unifying concept categories, YAML frontmatter schemas, link rules, and ingestion workflows across AGENTS.md, ingest skills, and system docs.
+* **Creation**: Ingested [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+* **Creation**: Ingested [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) into knowledgebase with bidirectional links to/fro related playbooks and metrics.
+
 ## 2026-08-03
 * **Creation**: Ingested [Relative Valuation Framework](/valuations/relative-valuation.md) into knowledgebase.
 * **Creation**: Ingested [Real Options Valuation Framework](/valuations/real-options-valuation.md) into knowledgebase.

@@ -43,3 +43,7 @@ def compute_synthetic_rating(interest_coverage_ratio: float) -> dict:
 Attested calculation mapping a firm's Interest Coverage Ratio ($\frac{EBIT}{\text{Interest Expense}}$) to Damodaran's synthetic credit rating lookup table and default spread over risk-free rate.[^damodaran-ratings]
 
 [^damodaran-ratings]: Damodaran Credit Ratings and Default Spreads Lookup Data
+
+# Related Concepts
+
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.

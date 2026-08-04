@@ -37,6 +37,8 @@ Real Options Valuation applies option pricing theory (Black-Scholes and Binomial
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md)
 * [Risk Management & Position Sizing](/playbooks/risk-management.md)

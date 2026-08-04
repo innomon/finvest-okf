@@ -39,3 +39,7 @@ Pioneered by Benjamin Graham and Warren Buffett, value investing requires purcha
    * Require minimum 25%-30% Margin of Safety below conservative DCF fair value.
 
 [^intelligent-investor]: Benjamin Graham - The Intelligent Investor & Security Analysis
+
+# Related Concepts
+
+* [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons.

@@ -16,11 +16,12 @@ This file contains operational instructions, structural conventions, and memory 
 All concepts, references, and playbooks in this repository adhere to the **Open Knowledge Format (OKF) v0.2 Specification**.
 
 ### Core Requirements
-1. **YAML Frontmatter**: Every concept `.md` file MUST start with a YAML frontmatter block containing a valid `type` key:
+1. **Canonical Taxonomy Specification**: All concept classifications, directory structures, and metadata rules derive from the single canonical specification at [`/references/taxonomy.md`](/references/taxonomy.md).
+2. **YAML Frontmatter**: Every concept `.md` file MUST start with a YAML frontmatter block containing a valid `type` key matching the canonical taxonomy:
    ```yaml
    ---
    type: <Concept Type>
-   title: "Display Display Title"
+   title: "Display Title"
    description: "One-sentence summary."
    tags: [tag1, tag2]
    status: stable
@@ -28,7 +29,7 @@ All concepts, references, and playbooks in this repository adhere to the **Open 
    generated: { by: "human:name", at: "2026-07-27T00:00:00Z" }
    ---
    ```
-2. **Taxonomy & Concept Types**:
+3. **Taxonomy & Concept Types**: See [`/references/taxonomy.md`](/references/taxonomy.md) for full taxonomy definitions:
    - `Asset Class`: Located in `asset-classes/`
    - `Valuation Framework`: Located in `valuations/`
    - `Metric`: Located in `metrics/`
@@ -36,10 +37,10 @@ All concepts, references, and playbooks in this repository adhere to the **Open 
    - `Market Structure`: Located in `markets/`
    - `Attested Computation`: Located in `computations/`
    - `Skill` / `Reference`: Located in `references/`
-3. **Reserved Filenames**:
+4. **Reserved Filenames**:
    - `index.md`: Directory listing. Root `index.md` MUST carry `okf_version: "0.2"`. Subdirectory `index.md` files contain clean bullet links.
    - `log.md`: Chronological change log formatted with `## YYYY-MM-DD` headings.
-4. **Link Format**: Always use absolute bundle-relative links (e.g., `[Title](/category/file.md)`).
+5. **Link Format**: Always use absolute bundle-relative links (e.g., `[Title](/category/file.md)`). Ensure bidirectional links (to/fro) are maintained across related concepts.
 
 ---
 

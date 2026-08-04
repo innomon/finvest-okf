@@ -9,3 +9,5 @@ Directory of strategic investment workflows, fundamental analytical frameworks, 
 * [Risk Management & Position Sizing](/playbooks/risk-management.md) - Risk control frameworks including stop-loss rules, position limits, and VaR.
 * [Narrative and Numbers Framework](/playbooks/narrative-and-numbers.md) - Playbook connecting qualitative business strategy stories with quantitative DCF valuation inputs.
 * [Young Growth & Tech Company Valuation](/playbooks/young-growth-valuation.md) - Valuation playbook for early-stage and high-growth companies with operating losses and survival risk.
+* [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons on quantitative model building, talent acquisition, culture, and research philanthropy.
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.

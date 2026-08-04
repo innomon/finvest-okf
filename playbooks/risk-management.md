@@ -34,3 +34,7 @@ Effective investment management requires strict risk controls to protect capital
 3. **Hard Stop-Loss Rules**: Mandatory position review upon 15% drawdown from cost basis.
 
 [^garp-frm]: GARP Financial Risk Manager (FRM) Handbook
+
+# Related Concepts
+
+* [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons.

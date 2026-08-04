@@ -35,6 +35,8 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) - Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.
 
 ### Investment Playbooks & Strategies
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+* [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons on quantitative model building, talent acquisition, culture, and research philanthropy.
 * [Value Investing Framework](/playbooks/value-investing-framework.md) - Fundamental analysis strategy focusing on intrinsic value margin of safety.
 * [Portfolio Rebalancing](/playbooks/portfolio-rebalancing.md) - Systematic strategy for resetting target asset allocation weights to control risk.
 * [Risk Management & Position Sizing](/playbooks/risk-management.md) - Stop loss strategies, Value at Risk (VaR), and capital allocation principles.
@@ -53,6 +55,7 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Synthetic Credit Rating Computation](/computations/synthetic-rating-calc.md) - Attested calculation mapping firm interest coverage ratios to Damodaran synthetic credit ratings and default spreads.
 
 ### Agent Skills & References
+* [OKF Taxonomy Specification](/references/taxonomy.md) - Single canonical taxonomy specification defining concept types, directory structures, YAML frontmatter schemas, link conventions, and ingestion rules.
 * [References Directory](/references/index.md) - Operational attesters, skill specifications, and schemas.
 * [Beancount Accounting Skill](/references/skills/beancount-accounting/SKILL.md) - Financial double-entry ledger management and reporting workflows.
 * [Financial PDF Processor Skill](/references/skills/pdf-processor/SKILL.md) - PDF extraction of financial reports, prospectuses, and statement tables.

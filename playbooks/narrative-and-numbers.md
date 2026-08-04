@@ -29,6 +29,10 @@ The Narrative and Numbers framework, originated by Aswath Damodaran, bridges qua
 
 # Related Concepts
 
+* [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
+
+* [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons.
+
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Value Investing Framework](/playbooks/value-investing-framework.md)
 * [Risk Management & Position Sizing](/playbooks/risk-management.md)
