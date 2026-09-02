@@ -38,3 +38,4 @@ Effective investment management requires strict risk controls to protect capital
 # Related Concepts
 
 * [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons.
+* [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md) - Systematic intraday options buying framework by CA Nitin Murarka using PCR, VWAP, and Day Low stop losses.

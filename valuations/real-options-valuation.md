@@ -41,4 +41,6 @@ Real Options Valuation applies option pricing theory (Black-Scholes and Binomial
 
 * [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md)
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md)
+* [Black-Scholes Option Pricing Framework](/valuations/black-scholes-model.md) - Foundational European option pricing methodology applied to corporate real options.
+* [Implied Volatility (IV)](/metrics/implied-volatility.md) - Risk metric capturing uncertainty for option valuation.
 * [Risk Management & Position Sizing](/playbooks/risk-management.md)

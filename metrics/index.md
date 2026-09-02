@@ -12,3 +12,4 @@ Directory of essential financial metrics, ratios, and performance measures used 
 * [Dividend Yield](/metrics/dividend-yield.md) - Ratio of annual dividend payments relative to stock price.
 * [Equity Risk Premium (ERP)](/metrics/equity-risk-premium.md) - Measure of excess return required over risk-free rate, introducing Damodaran implied ERP and Country Risk Premium (CRP).
 * [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) - Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.
+* [Implied Volatility (IV)](/metrics/implied-volatility.md) - Forward-looking market risk metric derived by numerically inverting the Black-Scholes formula from observable option market clearing prices.

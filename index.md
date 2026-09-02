@@ -23,6 +23,7 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Weighted Average Cost of Capital (WACC)](/valuations/wacc.md) - Calculation of a firm's cost of capital weighting debt and equity costs.
 * [Relative Valuation Framework](/valuations/relative-valuation.md) - Valuation methodology comparing asset pricing using market multiples (P/E, EV/EBITDA, EV/Sales) adjusted for growth and risk.
 * [Real Options Valuation Framework](/valuations/real-options-valuation.md) - Valuation framework applying Black-Scholes option pricing to corporate real options, patents, undeveloped reserves, and distressed equity.
+* [Black-Scholes Option Pricing Framework](/valuations/black-scholes-model.md) - Analytical European option valuation based on no-arbitrage continuous-time replication.
 
 ### Financial Metrics & Ratios
 * [Sharpe Ratio](/metrics/sharpe-ratio.md) - Risk-adjusted return measure comparing excess return to standard deviation.
@@ -33,15 +34,18 @@ This bundle contains curated, human-readable, and machine-verifiable knowledge c
 * [Dividend Yield](/metrics/dividend-yield.md) - Annual dividend payouts relative to market share price.
 * [Equity Risk Premium (ERP)](/metrics/equity-risk-premium.md) - Measure of excess return required over risk-free rate, introducing Damodaran implied ERP and Country Risk Premium (CRP).
 * [Reinvestment Rate & Fundamental Growth](/metrics/reinvestment-rate.md) - Capital reinvestment metric linking EBIT(1-t) retention, ROIC, and fundamental organic growth rates.
+* [Implied Volatility (IV)](/metrics/implied-volatility.md) - Forward-looking market risk metric derived by inverting Black-Scholes from option market clearing prices.
 
 ### Investment Playbooks & Strategies
 * [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) - Master valuation framework synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.
 * [James H. Simons: Quantitative Investment & Model Infrastructure](/playbooks/math2money.md) - Master interview transcript, executive summary, and key takeaways from James Simons on quantitative model building, talent acquisition, culture, and research philanthropy.
+* [Quantitative Finance: Foundations & Portfolio Optimization](/playbooks/quantitative-finance-intro.md) - Quantitative investment playbook covering stationary return distributions, pair trading, and mean-variance optimization.
 * [Value Investing Framework](/playbooks/value-investing-framework.md) - Fundamental analysis strategy focusing on intrinsic value margin of safety.
 * [Portfolio Rebalancing](/playbooks/portfolio-rebalancing.md) - Systematic strategy for resetting target asset allocation weights to control risk.
 * [Risk Management & Position Sizing](/playbooks/risk-management.md) - Stop loss strategies, Value at Risk (VaR), and capital allocation principles.
 * [Narrative and Numbers Framework](/playbooks/narrative-and-numbers.md) - Playbook connecting qualitative business strategy stories with quantitative DCF valuation inputs.
 * [Young Growth & Tech Company Valuation](/playbooks/young-growth-valuation.md) - Valuation playbook for early-stage and high-growth companies with operating losses and survival risk.
+* [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md) - Intraday options buying framework using Put-Call Ratio (PCR), Open Interest imbalance, VWAP entries, and high-gamma strike selection.
 
 ### Markets & Exchanges
 * [Equity Markets](/markets/equity-markets.md) - Public stock exchanges, liquidity tiers, primary/secondary offerings, and market structure.

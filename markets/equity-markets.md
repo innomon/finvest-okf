@@ -32,3 +32,8 @@ Equity markets facilitate the issuance and trading of corporate shares.[^nyse-tr
 * **Market Makers**: Institutional liquidity providers maintaining two-sided quotes to narrow bid-ask spreads.
 
 [^nyse-trading-guide]: NYSE Market Model & Order Execution Manual
+
+# Related Concepts
+
+* [Equities Asset Class](/asset-classes/equities.md) - Common and preferred stock instruments, residual claims, and equity characteristics.
+* [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md) - Intraday options buying framework leveraging NSE 3-minute Open Interest dynamics and VWAP fair value execution.

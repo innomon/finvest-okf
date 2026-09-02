@@ -40,4 +40,10 @@ Where:
 
 Refer to the [Sharpe Ratio Attested Computation](/computations/sharpe-ratio-calc.md).
 
+# Related Concepts
+
+* [Quantitative Finance: Foundations & Portfolio Optimization](/playbooks/quantitative-finance-intro.md) - Mean-variance portfolio construction and objective functions.
+* [Risk Management & Position Sizing](/playbooks/risk-management.md) - Stop-loss rules and drawdown management.
+* [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md) - Data-driven intraday options buying framework.
+
 [^sharpe-1966]: William F. Sharpe (1966) - Mutual Fund Performance

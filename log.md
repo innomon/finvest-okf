@@ -1,5 +1,13 @@
 # Knowledgebase Update Log
 
+## 2026-09-02
+* **Creation**: Ingested [Black-Scholes Option Pricing Framework](/valuations/black-scholes-model.md) into knowledgebase.
+* **Creation**: Ingested [Implied Volatility (IV)](/metrics/implied-volatility.md) into knowledgebase.
+* **Creation**: Ingested [Quantitative Finance: Foundations & Portfolio Optimization](/playbooks/quantitative-finance-intro.md) into knowledgebase.
+
+* **Creation**: Ingested [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md) into knowledgebase.
+
+
 ## 2026-08-04
 * **Creation**: Established single canonical [OKF Taxonomy Specification](/references/taxonomy.md) unifying concept categories, YAML frontmatter schemas, link rules, and ingestion workflows across AGENTS.md, ingest skills, and system docs.
 * **Creation**: Ingested [Aswath Damodaran Valuation Master Playbook](/playbooks/damodaran-valuation-playbook.md) synthesizing DCF, narrative-to-numbers, growth estimation, relative multiples, implied ERP, and real options.

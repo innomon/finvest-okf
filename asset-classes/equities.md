@@ -48,6 +48,7 @@ Equities represent fractional ownership claims in a enterprise entity.[^sec-inve
 * Evaluate corporate valuation using [Discounted Cash Flow (DCF)](/valuations/dcf-valuation.md).
 * Measure shareholder returns using [Free Cash Flow (FCF)](/metrics/free-cash-flow.md) and [Price-to-Earnings Ratio](/metrics/pe-ratio.md).
 * Trade equities in primary and secondary markets via [Equity Markets](/markets/equity-markets.md).
+* Execute derivative trading strategies with [Rules-Based Intraday Options Strategy](/playbooks/upserge-option-trading.md).
 
 [^cfa-equity-guide]: CFA Institute Equity Asset Valuation Guide
 [^sec-investor-gov]: US SEC Investor Education Guide on Stocks
